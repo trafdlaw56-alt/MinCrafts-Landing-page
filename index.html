@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MainCrafts — Build Smarter (2026 Portfolio &amp; Engineering Studio)</title>
+
+  <meta
+    name="description"
+    content="MainCrafts — Full-Stack Digital Engineering Studio & Portfolio. We craft fast, scalable, and beautifully engineered digital products for ambitious teams."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.maincrafts.com/" />
+  <link rel="icon" href="images/favicon.ico" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MainCrafts Technology" />
+  <meta property="og:title" content="MainCrafts — Build Smarter" />
+  <meta
+    property="og:description"
+    content="We craft fast, scalable and beautifully engineered digital products that help ambitious teams turn ideas into technology that works."
+  />
+  <meta property="og:url" content="https://www.maincrafts.com/" />
+
+  <!-- Google Fonts: Poppins (Display) & Inter (Body) matching Adobe Express theme -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('maincrafts-adobe-theme');
+        var theme = saved === 'dark' || saved === 'light' ? saved : 'light';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation (Adobe Express Glass Nav + Accessible Dropdown & Theme Toggle) -->
+  <header class="site-nav" id="top">
+    <div class="container site-nav__inner">
+      <a class="brand" href="#home" aria-label="MainCrafts Home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19V6l8 8 8-8v13" />
+          </svg>
+        </span>
+        <span class="brand__name">Main<em>Crafts</em></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary Navigation">
+        <ul class="menu">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#features">Features</a></li>
+          <li class="has-dropdown">
+            <button
+              type="button"
+              class="menu__trigger"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls="services-dropdown"
+            >
+              <span>Services</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 4l4 4 4-4" />
+              </svg>
+            </button>
+            <ul class="dropdown" id="services-dropdown" role="menu" aria-label="Services submenu">
+              <li class="dropdown__panel" role="none">
+                <a href="#services" class="dropdown-link" data-service="custom-software" role="menuitem">
+                  <strong>Custom Software</strong>
+                  <small>Full-stack web apps &amp; portals</small>
+                </a>
+                <a href="#services" class="dropdown-link" data-service="cloud-devops" role="menuitem">
+                  <strong>Cloud &amp; DevOps</strong>
+                  <small>Automated CI/CD &amp; edge hosting</small>
+                </a>
+                <a href="#services" class="dropdown-link" data-service="ai-automation" role="menuitem">
+                  <strong>AI &amp; Automation</strong>
+                  <small>Smart workflows &amp; telemetry</small>
+                </a>
+                <a href="#services" class="dropdown-link" data-service="tech-consulting" role="menuitem">
+                  <strong>Tech Consulting</strong>
+                  <small>Product strategy &amp; MVP sprints</small>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="menu__cta-item">
+            <a class="nav-cta" href="#contact">Get Started</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+        >
+          <svg class="icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M16.5 11.8A7 7 0 0 1 8.2 3.5a7 7 0 1 0 8.3 8.3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.8" />
+            <path d="M10 2V4M10 16V18M2 10H4M16 10H18M4.3 4.3L5.7 5.7M14.3 14.3L15.7 15.7M15.7 4.3L14.3 5.7M5.7 14.3L4.3 15.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="theme-label">Dark</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-burger"
+          id="nav-burger"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section (Adobe Express Navy-to-Cobalt Gradient + Coral CTA) -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__inner">
+          <span class="hero__badge">2026 Technology Studio &amp; Portfolio</span>
+          <h1 id="hero-heading">Build Smarter with <em>MainCrafts</em></h1>
+          <p>
+            We craft fast, scalable and beautifully engineered digital products that help
+            ambitious teams turn ideas into technology that works.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#portfolio">
+              <span>Get Started</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Clean Interactive Portfolio Snapshot Card -->
+        <aside class="hero-card" aria-label="2026 Studio Portfolio Snapshot">
+          <div class="hero-card__top">
+            <span class="hero-card__dot"></span>
+            <span>MainCrafts 2026 Showcase</span>
+            <span class="hero-card__pill">Live</span>
+          </div>
+          <div class="hero-card__stats">
+            <div>
+              <strong>99.98%</strong>
+              <span>Uptime SLA</span>
+            </div>
+            <div>
+              <strong>&lt;180ms</strong>
+              <span>Edge Load</span>
+            </div>
+          </div>
+          <ul class="hero-card__tracks">
+            <li><span>01</span> Web &amp; Product Design</li>
+            <li><span>02</span> Full-Stack Applications</li>
+            <li><span>03</span> Cloud, DevOps &amp; AI Flows</li>
+          </ul>
+          <a href="#contact" class="hero-card__link">Start a project or apply &rarr;</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Floating At-A-Glance Bar (Adobe Express Overlapping Card) -->
+    <section class="glance" id="glance" aria-label="At a glance">
+      <div class="glance__bar">
+        <div class="glance__grid">
+          <div class="glance__item">
+            <strong>4</strong>
+            <span>Core service areas</span>
+          </div>
+          <div class="glance__item">
+            <strong>100%</strong>
+            <span>Responsive on every screen</span>
+          </div>
+          <div class="glance__item">
+            <strong>24/7</strong>
+            <span>Monitoring &amp; reliability</span>
+          </div>
+          <div class="glance__item">
+            <strong>140+</strong>
+            <span>Products shipped by 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (Why MainCrafts) -->
+    <section class="features reveal-block" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Why MainCrafts</span>
+          <h2 id="features-heading">Technology built to move you forward</h2>
+          <p>Everything you need to launch, grow and scale — engineered with care by our team.</p>
+        </header>
+
+        <div class="features__grid">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" />
+              </svg>
+            </div>
+            <h3>Lightning Fast</h3>
+            <p>
+              Optimized performance from the first line of code, so your product loads instantly
+              and feels effortless.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="14" height="11" rx="2" />
+                <rect x="14" y="9" width="8" height="12" rx="2" fill="rgba(255,255,255,0.3)" />
+              </svg>
+            </div>
+            <h3>Fully Responsive</h3>
+            <p>
+              Pixel-perfect experiences across desktop, tablet and mobile, with no compromises on
+              any screen.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 20h18M6 20V14M11 20V9M16 20V5M21 20V2" />
+              </svg>
+            </div>
+            <h3>Scalable by Design</h3>
+            <p>
+              Cloud-ready architecture that grows with your users, from your first customer to your
+              millionth.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5l8-3z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Secure &amp; Reliable</h3>
+            <p>
+              Enterprise-grade security and monitoring keep your data protected and your services
+              always on.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Innovative & Easily Understood Portfolio Showcase -->
+    <section class="portfolio reveal-block" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">2026 Selected Work</span>
+          <h2 id="portfolio-heading">Innovative &amp; Easy-to-Explore Portfolio</h2>
+          <p>
+            Filter by discipline or click any project card to see the exact problem solved, the
+            architecture used, and the real-world outcome.
+          </p>
+        </header>
+
+        <div class="portfolio-filters" role="group" aria-label="Filter portfolio projects">
+          <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">All Work</button>
+          <button type="button" class="filter-chip" data-filter="software" aria-pressed="false">Custom Software</button>
+          <button type="button" class="filter-chip" data-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+          <button type="button" class="filter-chip" data-filter="ai" aria-pressed="false">AI &amp; Automation</button>
+        </div>
+
+        <div class="portfolio__grid">
+          <article class="project-card" data-category="software">
+            <div class="project-thumb thumb-blue">
+              <span class="project-cat">Custom Software</span>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-body">
+              <h3>FinPulse Merchant Portal</h3>
+              <p>Unified real-time payment ledger and instant settlement dashboard for 40k+ SMBs.</p>
+              <div class="project-impact">
+                <span><strong>-48%</strong> Checkout drop-off</span>
+                <span><strong>99.99%</strong> API uptime</span>
+              </div>
+              <button
+                type="button"
+                class="project-btn"
+                data-case="finpulse"
+                aria-controls="case-modal"
+                aria-expanded="false"
+              >
+                Read Case Study &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ai">
+            <div class="project-thumb thumb-cyan">
+              <span class="project-cat">AI &amp; Automation</span>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-body">
+              <h3>FlowPilot Support Workspace</h3>
+              <p>AI-assisted triage queue that drafts verified answers and routes complex tickets in seconds.</p>
+              <div class="project-impact">
+                <span><strong>3.1x</strong> Faster resolution</span>
+                <span><strong>+32</strong> CSAT points</span>
+              </div>
+              <button
+                type="button"
+                class="project-btn"
+                data-case="flowpilot"
+                aria-controls="case-modal"
+                aria-expanded="false"
+              >
+                Read Case Study &rarr;
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="cloud">
+            <div class="project-thumb thumb-coral">
+              <span class="project-cat">Cloud &amp; DevOps</span>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-body">
+              <h3>EduScale Cohort Platform</h3>
+              <p>Auto-scaling learning portal built for 12,000 concurrent students and internship teams.</p>
+              <div class="project-impact">
+                <span><strong>140ms</strong> Global load</span>
+                <span><strong>0</strong> Launch downtime</span>
+              </div>
+              <button
+                type="button"
+                class="project-btn"
+                data-case="eduscale"
+                aria-controls="case-modal"
+                aria-expanded="false"
+              >
+                Read Case Study &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Interactive Section (Synced with Header Dropdown) -->
+    <section class="services reveal-block" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Our Services</span>
+          <h2 id="services-heading">Four specialized divisions, one clear partner</h2>
+          <p>Click any service below—or choose it from the header menu—to see how we help.</p>
+        </header>
+
+        <div class="services-shell">
+          <div class="service-tabs" role="tablist" aria-label="MainCrafts Service Divisions">
+            <button
+              type="button"
+              id="srv-tab-1"
+              class="service-tab is-active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="srv-panel-1"
+              data-service-tab="custom-software"
+            >
+              Custom Software
+            </button>
+            <button
+              type="button"
+              id="srv-tab-2"
+              class="service-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="srv-panel-2"
+              tabindex="-1"
+              data-service-tab="cloud-devops"
+            >
+              Cloud &amp; DevOps
+            </button>
+            <button
+              type="button"
+              id="srv-tab-3"
+              class="service-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="srv-panel-3"
+              tabindex="-1"
+              data-service-tab="ai-automation"
+            >
+              AI &amp; Automation
+            </button>
+            <button
+              type="button"
+              id="srv-tab-4"
+              class="service-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="srv-panel-4"
+              tabindex="-1"
+              data-service-tab="tech-consulting"
+            >
+              Tech Consulting
+            </button>
+          </div>
+
+          <div class="service-panels">
+            <article
+              id="srv-panel-1"
+              class="service-panel is-active"
+              role="tabpanel"
+              aria-labelledby="srv-tab-1"
+              data-service-panel="custom-software"
+            >
+              <div class="service-panel__copy">
+                <span class="service-pill">Division 01 · Product Engineering</span>
+                <h3>Custom Software &amp; Responsive Web Platforms</h3>
+                <p>
+                  We design and engineer web apps, customer portals, and flagship marketing sites
+                  built for speed, accessibility, and effortless day-to-day growth.
+                </p>
+                <ul>
+                  <li>Responsive UI systems across desktop, tablet &amp; mobile</li>
+                  <li>Clean API architecture and secure authentication</li>
+                  <li>Tested, maintainable code ready for your team</li>
+                </ul>
+              </div>
+              <aside class="service-panel__stat">
+                <strong>2.4x</strong>
+                <span>Faster sprint-to-launch delivery</span>
+              </aside>
+            </article>
+
+            <article
+              id="srv-panel-2"
+              class="service-panel"
+              role="tabpanel"
+              aria-labelledby="srv-tab-2"
+              data-service-panel="cloud-devops"
+              hidden
+            >
+              <div class="service-panel__copy">
+                <span class="service-pill">Division 02 · Infrastructure</span>
+                <h3>Cloud Architecture &amp; DevOps Automation</h3>
+                <p>
+                  Zero-downtime deployment pipelines, global CDN edge caching, and live uptime
+                  monitoring that absorb traffic spikes smoothly.
+                </p>
+                <ul>
+                  <li>Automated CI/CD &amp; instant preview environments</li>
+                  <li>Multi-region availability &amp; edge routing</li>
+                  <li>Real-time error tracking and alerts</li>
+                </ul>
+              </div>
+              <aside class="service-panel__stat">
+                <strong>99.98%</strong>
+                <span>Verified production uptime SLA</span>
+              </aside>
+            </article>
+
+            <article
+              id="srv-panel-3"
+              class="service-panel"
+              role="tabpanel"
+              aria-labelledby="srv-tab-3"
+              data-service-panel="ai-automation"
+              hidden
+            >
+              <div class="service-panel__copy">
+                <span class="service-pill">Division 03 · Intelligence</span>
+                <h3>AI Workflows &amp; Smart Automation</h3>
+                <p>
+                  Practical AI features integrated directly into your product—from instant search
+                  and triage assistants to automated reporting pipelines.
+                </p>
+                <ul>
+                  <li>Human-friendly streaming interfaces</li>
+                  <li>Safe validation &amp; transparent telemetry</li>
+                  <li>Measurable hours saved per week</li>
+                </ul>
+              </div>
+              <aside class="service-panel__stat">
+                <strong>3.1x</strong>
+                <span>Average workflow speed improvement</span>
+              </aside>
+            </article>
+
+            <article
+              id="srv-panel-4"
+              class="service-panel"
+              role="tabpanel"
+              aria-labelledby="srv-tab-4"
+              data-service-panel="tech-consulting"
+              hidden
+            >
+              <div class="service-panel__copy">
+                <span class="service-pill">Division 04 · Strategy</span>
+                <h3>Tech Consulting &amp; 14-Day MVP Sprints</h3>
+                <p>
+                  Clear architecture reviews, technical roadmaps, and hands-on mentorship for
+                  startup founders and engineering cohorts.
+                </p>
+                <ul>
+                  <li>Plain-English architecture blueprints</li>
+                  <li>Performance, UX &amp; accessibility audits</li>
+                  <li>Actionable 2-week launch roadmaps</li>
+                </ul>
+              </div>
+              <aside class="service-panel__stat">
+                <strong>14 Days</strong>
+                <span>Concept to live production URL</span>
+              </aside>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works (Adobe Express 4 Numbered Step Cards + Interactive Plain-English Detail Bar) -->
+    <section class="steps reveal-block" id="how-it-works" aria-labelledby="steps-heading">
+      <div class="container steps__wrap">
+        <header class="steps__head">
+          <span class="eyebrow">How it works</span>
+          <h2 id="steps-heading">From idea to launch in four simple steps</h2>
+          <p>
+            A clear, transparent process that anyone can follow — click any step to see what
+            happens behind the scenes.
+          </p>
+        </header>
+
+        <ol class="steps__list">
+          <li>
+            <button type="button" class="step-card is-active" data-step="1" aria-pressed="true">
+              <h3>Discover</h3>
+              <p>We listen to your goals and define what success looks like.</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="step-card" data-step="2" aria-pressed="false">
+              <h3>Design</h3>
+              <p>We plan a clean, simple experience and share it for your approval.</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="step-card" data-step="3" aria-pressed="false">
+              <h3>Build</h3>
+              <p>Our engineers craft fast, secure and responsive technology.</p>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="step-card" data-step="4" aria-pressed="false">
+              <h3>Launch &amp; Support</h3>
+              <p>We go live together and keep monitoring, improving and supporting.</p>
+            </button>
+          </li>
+        </ol>
+
+        <div class="step-detail-bar" id="step-detail-bar" aria-live="polite">
+          <div>
+            <span class="step-detail-badge" id="step-detail-badge">Step 01 · Days 1–3</span>
+            <h3 id="step-detail-title">Discover: Understanding Your Goals</h3>
+            <p id="step-detail-desc">
+              You share your idea or problem in plain language. We map out the pages, user flow,
+              and a clear timeline before writing any code.
+            </p>
+          </div>
+          <div class="step-detail-deliverable">
+            <small>What you receive</small>
+            <strong id="step-detail-output">Clear Sitemap &amp; Project Blueprint</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Portfolio Inquiry Section -->
+    <section class="contact reveal-block" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <span class="eyebrow">Start a Conversation</span>
+          <h2 id="contact-heading">Ready to build smarter in 2026?</h2>
+          <p>
+            Whether you are launching a startup, upgrading a company website, or applying to join
+            our Full-Stack Internship team, send a quick note below.
+          </p>
+
+          <div class="contact__cards">
+            <a href="mailto:hr@maincrafts.com" class="contact__item">
+              <span class="contact__label">Email</span>
+              <strong>hr@maincrafts.com</strong>
+            </a>
+            <a href="https://www.maincrafts.com" target="_blank" rel="noopener noreferrer" class="contact__item">
+              <span class="contact__label">Website</span>
+              <strong>www.maincrafts.com</strong>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact__form" id="contact-form" method="POST" action="#contact" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="full-name">Full Name</label>
+              <input id="full-name" name="name" type="text" placeholder="Enter your full name" required />
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <label for="work-email">Work Email</label>
+              <input id="work-email" name="email" type="email" placeholder="you@company.com" required />
+              <span class="field-error" id="email-error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="service-select">Area of Interest</label>
+            <select id="service-select" name="service" required>
+              <option value="Custom Software">Custom Software</option>
+              <option value="Cloud & DevOps">Cloud &amp; DevOps</option>
+              <option value="AI & Automation">AI &amp; Automation</option>
+              <option value="Tech Consulting">Tech Consulting</option>
+              <option value="Internship Application">Full-Stack Internship Application</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="project-message">Project or Portfolio Details</label>
+            <textarea
+              id="project-message"
+              name="message"
+              rows="4"
+              minlength="10"
+              placeholder="Tell us about your project idea, timeline, or portfolio link..."
+              required
+            ></textarea>
+            <span class="field-error" id="message-error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-full" id="contact-submit">
+            <span class="btn-label">Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Deep Midnight Navy from Adobe Express Template, Updated to 2026) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <a class="brand" href="#home" aria-label="MainCrafts back to top">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19V6l8 8 8-8v13" />
+            </svg>
+          </span>
+          <span class="brand__name">Main<em>Crafts</em></span>
+        </a>
+
+        <ul class="footer__links">
+          <li>
+            <button type="button" class="footer-btn" data-modal-target="privacy-modal" aria-controls="privacy-modal" aria-expanded="false">
+              Privacy Policy
+            </button>
+          </li>
+          <li>
+            <button type="button" class="footer-btn" data-modal-target="terms-modal" aria-controls="terms-modal" aria-expanded="false">
+              Terms
+            </button>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <p class="footer__copy">Copyright &copy; 2026 MainCrafts Technology. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Case Study Portfolio Modal -->
+  <div class="modal-backdrop" id="case-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="case-title">
+      <div class="modal-head">
+        <h3 id="case-title">Case Study</h3>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <span class="service-pill" id="case-category">Category</span>
+        <p id="case-problem"></p>
+        <div class="case-box">
+          <strong>Solution Built</strong>
+          <p id="case-solution"></p>
+        </div>
+        <div class="case-box">
+          <strong>Measured Result (2026)</strong>
+          <p id="case-result"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div class="modal-backdrop" id="privacy-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+      <div class="modal-head">
+        <h3 id="privacy-title">Privacy Policy</h3>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          MainCrafts Technology respects your privacy. Details submitted through this portfolio
+          website are used solely to respond to your project inquiry or internship application.
+        </p>
+        <p>
+          We never sell personal data to third parties. Contact
+          <a href="mailto:hr@maincrafts.com">hr@maincrafts.com</a> for any privacy requests.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Terms Modal -->
+  <div class="modal-backdrop" id="terms-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+      <div class="modal-head">
+        <h3 id="terms-title">Terms of Service</h3>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          By accessing www.maincrafts.com, you agree to use our services and portfolio materials
+          responsibly in accordance with applicable law.
+        </p>
+        <p>
+          All client engagements, timelines, and deliverables are governed by mutually agreed
+          statements of work with MainCrafts Technology.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
